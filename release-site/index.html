@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="MonkeyCode-AI 制作的空调万能遥控器 Android 16 版本，支持真实红外码库和 3×4 桌面小组件。">
+  <meta name="theme-color" content="#101821">
+  <title>空调万能遥控器 - MonkeyCode-AI</title>
+  <link rel="icon" href="assets/app-icon.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="返回页面顶部">
+      <img src="assets/app-icon.png" alt="空调万能遥控器图标">
+      <span>空调万能遥控器</span>
+    </a>
+    <nav aria-label="页面导航">
+      <a href="#features">功能</a>
+      <a href="#guide">使用方法</a>
+      <a href="#widget">桌面小组件</a>
+    </nav>
+    <a class="header-download" href="downloads/MonkeyCode-AI-AirRemote-1.1.apk" download>下载 APK</a>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="maker">MONKEYCODE-AI 制作</p>
+        <h1>空调万能遥控器</h1>
+        <p class="hero-lead">把手机变成一台真正可用的空调红外遥控器。内置 153 个真实码组，支持功能扫频、码组保存和 Android 16 桌面快速控制。</p>
+        <div class="hero-actions">
+          <a class="download-button" href="downloads/MonkeyCode-AI-AirRemote-1.1.apk" download>
+            <span class="download-icon" aria-hidden="true">↓</span>
+            <span><strong>下载 Android APK</strong><small>版本 1.1 · 约 204 KB</small></span>
+          </a>
+          <a class="text-link" href="#guide">查看安装和使用方法 <span aria-hidden="true">→</span></a>
+        </div>
+        <dl class="release-facts">
+          <div><dt>系统</dt><dd>Android 6.0+</dd></div>
+          <div><dt>适配</dt><dd>Android 16 / API 36</dd></div>
+          <div><dt>版本</dt><dd>1.1 (2)</dd></div>
+          <div><dt>码库</dt><dd>153 个真实码组</dd></div>
+        </dl>
+      </div>
+
+      <div class="product-stage" aria-label="应用功能预览">
+        <div class="signal-lines" aria-hidden="true"><i></i><i></i><i></i></div>
+        <div class="phone-shell">
+          <div class="phone-speaker"></div>
+          <div class="app-bar">
+            <img src="assets/app-icon.png" alt="">
+            <span>空调万能遥控器</span>
+          </div>
+          <div class="lcd">
+            <div class="lcd-row"><strong>制冷</strong><span>风量 4</span></div>
+            <b>16<sup>°C</sup></b>
+            <div class="lcd-row lcd-bottom"><span>上下风</span><span>Flipper-Gree</span></div>
+          </div>
+          <p class="phone-status">短按发送 · 长按功能键扫频</p>
+          <div class="remote-grid">
+            <button type="button">制冷</button><button class="power" type="button">开/关</button><button type="button">制热</button>
+            <button type="button">模式</button><button type="button">风量</button><button type="button">上下摆风</button>
+          </div>
+          <div class="widget-mini">
+            <span>3×4 桌面小组件</span><strong>桌面直接控制</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="trust-strip" aria-label="产品验证信息">
+      <p><span>01</span><strong>真实 IR 码库</strong> 来源可追溯的空调红外波形</p>
+      <p><span>02</span><strong>本机直接发射</strong> 通过手机红外硬件发送</p>
+      <p><span>03</span><strong>构建已验证</strong> Release、Lint 与 APK 签名通过</p>
+    </section>
+
+    <section class="section features" id="features">
+      <div class="section-heading">
+        <p class="eyebrow">核心能力</p>
+        <h2>从配对到日常控制，一套完成</h2>
+        <p>功能围绕真实空调遥控场景设计，码库、扫频和桌面控制形成完整闭环。</p>
+      </div>
+      <div class="feature-list">
+        <article><span>153</span><h3>真实空调码组</h3><p>覆盖 92 个品牌目录，优先展示格力、美的、海尔、海信、小米、大金、三菱、松下等常见品牌。</p></article>
+        <article><span>6</span><h3>高覆盖功能键</h3><p>制冷、开关、制热、模式、风量和上下摆风，全部支持发送及对应功能扫频。</p></article>
+        <article><span>3×4</span><h3>Android 16 小组件</h3><p>桌面显示模式、温度、风量、摆风和码组状态，并可直接控制、扫频和保存码组。</p></article>
+        <article><span>IR</span><h3>手机红外直控</h3><p>使用 Android 标准 ConsumerIrManager 接口，发送保存在本机的真实红外波形。</p></article>
+      </div>
+    </section>
+
+    <section class="section guide" id="guide">
+      <div class="section-heading left">
+        <p class="eyebrow">新手指南</p>
+        <h2>安装、配对、开始使用</h2>
+      </div>
+      <div class="steps">
+        <article><div class="step-number">1</div><div><h3>下载并安装 APK</h3><p>点击页面中的“下载 Android APK”。下载完成后打开文件，根据系统提示允许浏览器安装此来源的应用，然后完成安装。</p><p class="step-note">应用版本为 1.1，支持覆盖安装此前使用相同签名的版本。</p></div></article>
+        <article><div class="step-number">2</div><div><h3>确认手机具备红外发射器</h3><p>打开应用后查看状态提示。具备红外发射器且系统向第三方应用开放接口时，应用即可发送信号。</p><p class="step-note">红外发射孔通常位于手机顶部。部分厂商仅向系统遥控应用开放硬件接口，实际能力以手机系统为准。</p></div></article>
+        <article><div class="step-number">3</div><div><h3>长按任一功能键扫频</h3><p>把手机顶部对准空调，长按“开/关”或其他目标功能。应用会只测试包含该功能的码组，并在屏幕上显示当前品牌与遥控器型号。</p></div></article>
+        <article><div class="step-number">4</div><div><h3>空调响应后松手保存</h3><p>观察到空调开机、蜂鸣或状态改变时立即松手。应用会保存最后一次成功提交给红外硬件的码组。</p></div></article>
+        <article><div class="step-number">5</div><div><h3>短按功能键日常控制</h3><p>完成配对后，短按制冷、开关、制热、模式、风量或上下摆风即可发送当前码组的对应信号。点击液晶屏中的码组名称可手动浏览完整码库。</p></div></article>
+      </div>
+    </section>
+
+    <section class="section widget" id="widget">
+      <div class="widget-copy">
+        <p class="eyebrow">ANDROID 16</p>
+        <h2>把完整遥控器放到桌面</h2>
+        <p>安装应用后，长按桌面空白区域，进入“小组件”，找到“空调遥控器 3×4”并拖到桌面。小组件与主应用共享码组和遥控状态。</p>
+        <ol>
+          <li><strong>直接控制：</strong>点击六个功能键发送已保存码组。</li>
+          <li><strong>桌面扫频：</strong>点击“扫频”，再重复点击目标功能键逐个测试码组。</li>
+          <li><strong>保存响应：</strong>空调响应后点击“保存响应码组”。</li>
+          <li><strong>切换码组：</strong>点击小组件标题或码组名称，应用会直接打开码组选择器。</li>
+        </ol>
+      </div>
+      <div class="widget-preview">
+        <div class="widget-header"><img src="assets/app-icon.png" alt=""><strong>空调万能遥控器</strong></div>
+        <div class="widget-screen"><div><b>制冷</b><strong>16°C</strong><span>风量 4</span></div><small>上下风　Flipper-Gree</small></div>
+        <div class="widget-buttons"><span>制冷</span><span class="red">开/关</span><span>制热</span><span>模式</span><span>风量</span><span>上下摆风</span></div>
+        <p>已发送 制冷</p>
+        <div class="scan-row"><span>扫频</span><strong>保存响应码组</strong></div>
+      </div>
+    </section>
+
+    <section class="section compatibility">
+      <div>
+        <p class="eyebrow">使用前确认</p>
+        <h2>兼容性与安全说明</h2>
+      </div>
+      <div class="compatibility-grid">
+        <article><h3>手机硬件</h3><p>实际红外控制需要手机内置红外发射器，并由系统向第三方应用开放 Android 标准红外接口。</p></article>
+        <article><h3>空调响应</h3><p>红外通信为单向发送，应用通过用户观察空调响应确定码组。扫频时请持续将手机顶部对准空调接收窗口。</p></article>
+        <article><h3>安装来源</h3><p>APK 采用 Android 调试证书签名，适合直接安装测试。系统提示未知来源时，请确认下载文件来自本发布页。</p></article>
+        <article><h3>文件校验</h3><p>SHA-256</p><code>85fb45c385a4b86c6a2cceca5a8daa0766d62450fbfd5098edf5c043ba9ddc84</code></article>
+      </div>
+    </section>
+
+    <section class="download-panel">
+      <div><p class="maker">MONKEYCODE-AI 制作</p><h2>现在下载，开始控制空调</h2><p>Android 6.0 及以上 · Android 16 桌面小组件 · 153 个真实码组</p></div>
+      <a class="download-button light" href="downloads/MonkeyCode-AI-AirRemote-1.1.apk" download><span class="download-icon" aria-hidden="true">↓</span><span><strong>下载 APK 1.1</strong><small>208,163 bytes</small></span></a>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-brand"><img src="assets/app-icon.png" alt=""><div><strong>空调万能遥控器</strong><span>由 MonkeyCode-AI 制作</span></div></div>
+    <p>基于公开真实红外数据构建。产品能力受手机红外硬件与空调型号影响。</p>
+    <p>© 2026 MonkeyCode-AI</p>
+  </footer>
+
+  <a class="mobile-download" href="downloads/MonkeyCode-AI-AirRemote-1.1.apk" download>下载 APK <span>↓</span></a>
+  <script src="script.js"></script>
+</body>
+</html>

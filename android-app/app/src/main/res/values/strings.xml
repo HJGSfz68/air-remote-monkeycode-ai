@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">空调万能遥控器</string>
+    <string name="widget_name">空调遥控器 3×4</string>
+    <string name="widget_description">完整控制、扫频并保存空调红外码组</string>
+    <string-array name="ac_modes">
+        <item>制冷</item>
+        <item>制热</item>
+        <item>除湿</item>
+        <item>送风</item>
+        <item>自动</item>
+    </string-array>
+</resources>
